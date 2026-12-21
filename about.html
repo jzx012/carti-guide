@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Об авторе — Playboi Carti</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CARTIEDU</a>
+      <nav aria-label="Основное меню">
+        <ul class="nav-menu">
+          <li><a href="index.html">ГЛАВНАЯ</a></li>
+          <li><a href="materials.html">МАТЕРИАЛЫ</a></li>
+          <li><a href="about.html" class="active">ОБ АВТОРЕ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1>КТО СДЕЛАЛ ЭТОТ САЙТ</h1>
+    <p>Учебный проект о творчестве Playboi Carti: биография, дискография, собственный бит и разбор клипов. Страница сделана в рамках изучения веб-технологий.</p>
+
+    <!-- hCard -->
+    <section id="hcard" class="content-block card">
+      <h2>Контакты</h2>
+      <div class="vcard">
+        <p class="fn"><strong class="n">Авдонькин Вячеслав</strong></p>
+        <p>студент, группа <span class="org">25нф-109</span></p>
+        <p class="adr"><span class="country-name">Россия</span>, учебный проект по веб-технологиям</p>
+        <p>Email: <a class="email" href="mailto:vyacheslav.avdonkin@example.edu">vyacheslav.avdonkin@example.edu</a></p>
+        <p class="note">Адрес почты указан как пример: это учебная работа, а не личная страница.</p>
+      </div>
+    </section>
+
+    <!-- hRecipe (переносный рецепт трека) -->
+    <section class="content-block card">
+      <h2>Рецепт трека в стиле Carti (переносный)</h2>
+      <p><em>Почему «рецепт» и почему переносный.</em> hRecipe описывает приготовление блюда через ингредиенты, шаги, время и выход. Те же поля точно ложатся на процесс: собрать трек — такая же пошаговая схема, как испечь хлеб. Здесь «ингредиент» — звук (темп, строй, эд-либ), «шаг» — действие в сессии, «выход» — готовый трек. Это учебная демонстрация микроформата, а не кулинарный рецепт.</p>
+      <h3 class="fn">«Картийский» трек: схема на 4 такта</h3>
+      <h4>Ингредиенты</h4>
+      <ul>
+        <li class="ingredient"><span class="amount">1</span> <span class="name">бит на 60–70 bpm</span> — больше воздуха, чем нот</li>
+        <li class="ingredient"><span class="amount">1</span> <span class="name">baby voice</span> — голос, поднятый и сжатый до шёпота</li>
+        <li class="ingredient"><span class="amount">2</span> <span class="name">эд-либа</span> — вскрик в паузе, считает доли вместо ударных</li>
+        <li class="ingredient"><span class="amount">1</span> <span class="name">пауза в 1 такт</span> — тишина, на ней держится всё</li>
+      </ul>
+      <h4>Выход и время</h4>
+      <p>Выход: <span class="yield">1 трек, ~2:30</span> · Время: <span class="prep-time">3 часа сессии</span> (2 — на паузу, 1 — на punch-in).</p>
+      <h4>Шаги</h4>
+      <ol class="instructions">
+        <li>Выставить темп <strong>65 bpm</strong>. Ничего не вешать на мастер — тишина должна остаться.</li>
+        <li>Записать голос <em>выше</em> бита, не в него. Слова не важны — важен слог.</li>
+        <li>В паузу между 2-м и 3-м тактом положить эд-либ. Один. Не два.</li>
+        <li>Punch-in: строчка поверх строчки, один выдох. Куплет готов.</li>
+      </ol>
+      <p class="note">Проверка: тот же Rich Results Test — карточка читается как Recipe (name, ingredients, prepTime, recipeInstructions). Поля кулинарные, содержание — про звук.</p>
+    </section>
+
+    <!-- Микроданные Person + источники -->
+    <section class="content-block card">
+      <h2>Автор как объект (микроданные)</h2>
+      <article itemscope itemtype="https://schema.org/Person">
+        <h3 itemprop="name">Авдонькин Вячеслав</h3>
+        <p>Группа: <span itemprop="affiliation">25нф-109</span> · Город: <span itemprop="homeLocation">Россия</span> (учебный проект)</p>
+        <p itemprop="description">Собрал сайт «Путеводитель по Playboi Carti»: три страницы, словарь во фрейме, таблица релизов и переносный рецепт звука.</p>
+        <p>Email: <a itemprop="email" href="mailto:vyacheslav.avdonkin@example.edu">vyacheslav.avdonkin@example.edu</a></p>
+      </article>
+    </section>
+
+    <section class="content-block card">
+      <h2>Источники</h2>
+      <blockquote>
+        <p>«Изначально Картер был подписан на местный андеграундный лейбл Awful Records, а затем на AWGE, принадлежащий ASAP Mob».</p>
+        <cite>— «Playboi Carti» — Русская Википедия</cite>
+      </blockquote>
+      <ul>
+        <li>Discogs — карточки релизов Playboi Carti, Die Lit, Whole Lotta Red, MUSIC, Baby.</li>
+        <li>Русская Википедия — статья «Playboi Carti».</li>
+        <li>Схема звука (bpm, «воздух», эд-либ) — слышимые параметры, не студийные замеры.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Авдонькин Вячеслав · 25нф-109 · Учебный проект о музыке</p>
+      <nav aria-label="Футер-навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="materials.html">Материалы</a></li>
+          <li><a href="about.html">Об авторе</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
